@@ -21,8 +21,14 @@ issue. A GitHub account is the only credential needed — replies happen here.
 
 ## Beta access, in short
 
-Access is granted by approval, one tester at a time. Approved testers receive the
-system image and the install guide directly. Builds are signed with AOSP test keys,
+Access is granted by approval, one tester at a time — **opening a request does not
+grant access to anything.** Every request is read and decided by hand, and there is
+no obligation to approve any of them.
+
+If you are approved, here is exactly what happens: you get a **read-only collaborator
+invite** to the private build repository, and a reply on your issue with the download
+link. Accept the invite, download the image, and follow the install steps in that
+repo. Access is personal to you and can be withdrawn at any time. Builds are signed with AOSP test keys,
 are not for production or emergency use, and **may not be redistributed, mirrored,
 or shared**. Because the beta is not publicly distributed, builds cannot be sent to
 embargoed destinations or restricted parties.
