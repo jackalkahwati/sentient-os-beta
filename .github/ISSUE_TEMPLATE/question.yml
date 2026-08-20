@@ -1,0 +1,17 @@
+name: Privacy or licence question
+description: Ask about the Privacy Notice, attributions, or licences
+title: "Question"
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe your question generally and **do not include personal or
+        sensitive information** in this public issue. If your question requires
+        personal detail, say so and a private channel can be arranged.
+  - type: textarea
+    id: q
+    attributes:
+      label: Your question
+    validations:
+      required: true

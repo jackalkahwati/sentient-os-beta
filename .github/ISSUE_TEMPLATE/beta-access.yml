@@ -1,0 +1,44 @@
+name: Beta access request
+description: Request access to the Sentient OS private beta
+title: "Beta access request"
+labels: ["beta-access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sentient OS is in private beta. Access is granted by approval, one tester at a time.
+
+        Please **do not include personal information** (email, phone, address) in this
+        public issue — a GitHub account is the only credential needed, and replies happen here.
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you use Sentient OS for?
+      placeholder: Building an agent adapter, testing the policy engine, evaluating it as a daily driver…
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Where would you run it?
+      options:
+        - Apple Silicon Mac (emulator)
+        - Linux arm64 host (emulator)
+        - Pixel 8a — hardware, when available
+        - Not sure yet
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know?
+      placeholder: Prior AOSP work, what you would stress-test…
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Acknowledgements
+      options:
+        - label: I have read the [Terms of Use](https://sentient-os-rouge.vercel.app/terms.html) and understand this is an unfinished, test-keyed build that is not for production or emergency use, and that I may not redistribute it.
+          required: true
+        - label: I am not located in an embargoed country or region and am not a restricted or denied party.
+          required: true

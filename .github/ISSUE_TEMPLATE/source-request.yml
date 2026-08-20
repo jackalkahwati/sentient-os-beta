@@ -1,0 +1,29 @@
+name: Source code request (GPL / LGPL / ODbL)
+description: Request corresponding source for GPL/LGPL components, or the OpenStreetMap-derived database
+title: "Source request"
+labels: ["source-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this to exercise your rights under the GPL, LGPL, or ODbL. There is no
+        cost, and you do not need to be a beta tester.
+  - type: input
+    id: release
+    attributes:
+      label: Which release?
+      placeholder: "e.g. v0.1.0-preview"
+    validations:
+      required: true
+  - type: checkboxes
+    id: what
+    attributes:
+      label: What are you requesting?
+      options:
+        - label: Corresponding source for GPL/LGPL components (e.g. Linux kernel, eSpeak NG)
+        - label: The OpenStreetMap-derived offline geocoding/routing database (ODbL)
+  - type: textarea
+    id: detail
+    attributes:
+      label: Anything else?
+      placeholder: Specific component, or preferred delivery method.
